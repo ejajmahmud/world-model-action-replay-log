@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "world-model-action-replay-log"
+version = "0.1.0"
+description = "Records and verifies continuous interactive world-simulation sessions (24fps frame timestamp regularity, user_action key/pointer deltas, mid-session prompt steering events, and SHA-256 replay chain integrity)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+world-model-action-replay-log = "world_model_action_replay_log.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["world_model_action_replay_log*"]
